@@ -1,0 +1,6 @@
+{
+  "name": "ORGEN NUSANTARA PWD SX600",
+  "description": "Digital Arranger Keyboard Workstation Nusantara dengan 8 Style, 15 Voice Etnik & Modern, Buku Chord Auto-Scroll, Pemutar MIDI/MP3/SF2, dan Karaoke YouTube. Pengembang: Purwadi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
