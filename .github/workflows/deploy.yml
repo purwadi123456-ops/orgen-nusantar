@@ -2,7 +2,7 @@ name: Deploy Orgen Nusantara
 
 on:
   push:
-    branches: ["utama"]
+    branches: ["main", "utama"]
   workflow_dispatch:
 
 permissions:
@@ -29,11 +29,7 @@ jobs:
       - name: Install & Build on2
         working-directory: on2
         run: |
-          if [ -f package-lock.json ]; then
-            npm ci
-          else
-            npm install
-          fi
+          npm install --legacy-peer-deps
           npm run build
 
       - name: Upload artifact
